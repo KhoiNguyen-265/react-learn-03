@@ -1,0 +1,30 @@
+.post {
+    line-height: 1.3;
+    padding: 15px;
+    border: 1px solid #ccc;
+
+    &__title {
+        font-size: 3rem;
+        margin-bottom: 10px;
+    }
+
+    &__id {
+        margin-top: 10px;
+        text-align: right;
+    }
+}
+
+.comments {
+    &__list {
+        line-height: 1.3;
+        margin-top: 20px;
+    }
+
+    &__item {
+        margin-top: 20px;
+
+        strong {
+            font-weight: bold;
+        }
+    }
+}

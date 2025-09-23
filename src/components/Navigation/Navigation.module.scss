@@ -1,0 +1,54 @@
+$primary-color: #5d3bee;
+$text-color: #51586a;
+
+header {
+    position: sticky;
+    z-index: 1;
+    top: 0;
+    background: #ccc;
+}
+
+.container {
+    margin: 0 auto;
+    max-width: 90%;
+}
+
+.navbar__list {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.navbar__link {
+    position: relative;
+    display: inline-block;
+    padding: 16px 22px;
+    color: $text-color;
+    font-size: 1.8rem;
+    transition: 0.3s;
+}
+
+.navbar__link::after,
+.active::after {
+    position: absolute;
+    height: 2px;
+    width: 0;
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    content: "";
+    background: $primary-color;
+    border-radius: 2px;
+    transition: 0.3s;
+}
+
+.navbar__link:hover,
+.active {
+    color: $primary-color;
+    text-shadow: 1px 0 0 $primary-color;
+}
+
+.navbar__link:hover::after,
+.active::after {
+    width: calc(100% - 44px);
+}
